@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<head>
+  <title>Private Tours</title>
+  <!-- CSS Sheets Link -->
+  <link rel="stylesheet" href="../CSS files/customize.css">
+  <link rel="stylesheet" href="../CSS files/nav-bar.css">
+  <link rel="stylesheet" href="../CSS files/footer.css">
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <!-- Icon Links -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+    integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- AOS-Animation links -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+    <nav>
+
+        <div class="main">
+            <div class="contact" id="icons">
+                <i class="fa-solid fa-phone" id="custom-icon"></i>
+                <p>+92 313 2460960 | +92 332 3806683</p>
+            </div>
+          <div class="icons">
+                <p>Follow us on:</p>
+                <a href="https://www.facebook.com/TreoTravels" target="_blank"><i class="fa-brands fa-facebook-f" id="custom-icon"></i></a>
+                 <a href="https://www.instagram.com/treotravels" target="_blank"><i class="fa-brands fa-instagram" id="custom-icon"></i></a>
+            </div>
+            <div class="nav-bar">
+                <ul class="nav-menu" id="menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="About-us.html">About Us</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="Customize.html">Private Tours</a></li>
+                    <li><a href="group-tour.html">Group Tours </a></li>
+                </ul>
+                <a href="../index.html"><img src="../Asset/logo.png" class="image" height="200px"></a>
+                <ul class="nav-menu2" id="menu">
+                    <li><a href="Umrah.html">Umrah Service</a></li>
+                    <li><a href="testimonial.html">Testimonial</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <div class="intro" data-aos="flip-down" data-aos-duration="2500">
+  </div>
+
+  <div class="section">
+    <h2>BEST-SELLING CUSTOMIZED TOUR PACKAGES ACROSS PAKISTAN</h2>
+    <p>Our ready made packages are suitable for honeymoon, families and friends.</p>
+
+    <div class="grid">
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="../Asset/kasmir.jpg">
+        <div class="card-content">
+          <h3>KASHMIR & SHOGRAN</h3>
+          <small>10D/9N Tour</small>
+          <small>From Karachi</small>
+          <span class="btn" onclick="openForm('Kashmir & Shogran')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="../Asset/balakot.jpg">
+        <div class="card-content">
+          <h3>BALAKOT,SHOGRAN & SWAT</h3>
+          <small>8D/7N Tour</small>
+          <small>From Skardu</small>
+          <span class="btn" onclick="openForm('Balakot,Shogran & Swat')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="../Asset/nathiagali2.jpg" />
+        <div class="card-content">
+          <h3>KASHMIR & NATHIA GALI</h3>
+          <small>5D/4N Tour</small>
+          <small>From Skardu</small>
+          <span class="btn" onclick="openForm('kashmir & nathia gali')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card">
+        <img src="../Asset/skardu.jpg" />
+        <div class="card-content">
+          <h3>SKARDU & NARAN</h3>
+          <small>9D/8N Tour</small>
+          <small>From Islamabad</small>
+          <span class="btn" onclick="openForm('Skardu & Naran')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card">
+        <img src="../Asset/arangkel2.jpg" />
+        <div class="card-content">
+          <h3>KASHMIR WITH ARANG KEL</h3>
+          <small>7D/6N Tour</small>
+          <small>From Islamabad</small>
+          <span class="btn" onclick="openForm('Kashmir with Arang Kel')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="card">
+        <img src="../Asset/kalam.jpg" />
+        <div class="card-content">
+          <h3>SWAT, KALAM & MALAM JABBA</h3>
+          <small>5D/4N Tour</small>
+          <small>From Islamabad</small>
+          <span class="btn" onclick="openForm('Swat Kalam Malam Jabba')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="card">
+        <img src="../Asset/shogran.jpg" />
+        <div class="card-content">
+          <h3>KASHMIR & SHOGRAN</h3>
+          <small>10D/9N Tour</small>
+          <small>From Karachi</small>
+          <span class="btn" onclick="openForm('Kashmir & Shogran')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="card">
+        <img src="../Asset/kashmir2.jpeg" />
+        <div class="card-content">
+          <h3>KASHMIR WITH ARANG KEL</h3>
+          <small>7D/6N Tour</small>
+          <small>From Islamabad</small>
+          <span class="btn" onclick="openForm('Kashmir with Arang Kel')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+      <!-- CARD 9 -->
+      <div class="card">
+        <img src="../Asset/nathiagali2.jpg" />
+        <div class="card-content">
+          <h3>KASHMIR & NATHIA GALI</h3>
+          <small>5D/4N Tour</small>
+          <small>From Skardu</small>
+          <span class="btn" onclick="openForm('kashmir & nathia gali')">VIEW DETAILS</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+ <!-- MODAL FORM -->
+    <div class="modal" id="formModal">
+        <div class="formBox">
+            <div id="close">X</div>
+            <form id="grp-form">
+
+                <h3>FORM</h3>
+                <label>Name </label>
+                <input type="text" name="name" id="name" placeholder="Your Name">
+                <label>Email </label>
+                <input type="email" name="email" id="email" placeholder="Email">
+                <label>Contact No. </label>
+                <input type="text" name="phone" id="phone" placeholder="Contact No">
+                <label>Message </label>
+                <textarea name="message" id="message" placeholder="Message"></textarea>
+
+                <button class="submitBtn">Submit</button>
+            </form>
+        </div>
+    </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="../index.html"><img src="../Asset/logo.png" alt="Treo Travels" class="footer-logo"></a>
+        <p>
+          At Treo Travels, we focus on personalized and meaningful
+          travel experiences. Every trip is planned with passion and care
+          for our clients.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="../HTML files/terms-policy.html"><i class="fa-solid fa-angle-right"></i> Terms & Policies</a></li>
+          <li><a href="../HTML files/contact-us.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p><i class="fa-solid fa-phone"></i>+92 313 2460960 </p>
+        <p><i class="fa-solid fa-phone"></i>+92 332 3806683</p>
+        <p><i class="fa-brands fa-whatsapp"></i> +92 332 3806683 (Chat Bot)</p>
+        <p><i class="fa-solid fa-envelope"></i> info@treotravels.com</p>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/TreoTravels" target="_blank" class="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/treotravels" target="_blank" class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                  
+                </div>
+
+      </div>
+      <div class="footer-col affiliations">
+        <h3>Our Affiliations</h3>
+        <img src="../Asset/Nadra.jfif" alt="logo of Nadra">
+        <img src="../Asset/FBR.jfif" alt="Logo of FBR">
+        <img src="../Asset/CTA.jfif" alt="Logo of CTA">
+        <img src="../Asset/STDC.jfif" alt="Logo of STDC">
+        <img src="../Asset/PTDC.jfif" alt="Logo of PTDC" class="af-img">
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      All Rights Reserved © 2018 - 2026 | Treo Travels
+    </div>
+  </footer>
+
+    <script src="../JS files/prvtrs.js"></script>
+  
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+.intro {
+    position: relative;
+    height: 60vh;
+    overflow: hidden;
+    /* Imp to use because when we blurr img it becomes bigger than div */
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../Asset/testi-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(0px);
+    z-index: 1;
+}
+
+.testimonials-section {
+    padding: 80px 6%;
+    background-color: #0b6f6a;
+}
+
+
+/* ROWS */
+.row {
+    display: grid;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.two-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.three-col {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* CARD */
+.testimonial-card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-card h3 {
+    text-align: center;
+    color: #0b6f6a;
+    margin-bottom: 15px;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: var(--head-font);
+}
+
+.testimonial-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    text-align: justify;
+}
+
+.card-footer {
+    margin-top: auto;
+    text-align: center;
+}
+
+.name {
+    display: block;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.role {
+    display: block;
+    font-size: 13px;
+    color: #777;
+}
+
+.stars {
+    margin-top: 12px;
+    color: #f4b400;
+    font-size: 18px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+
+    .two-col,
+    .three-col {
+        grid-template-columns: 1fr;
+    }
+}

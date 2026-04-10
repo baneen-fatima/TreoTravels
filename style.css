@@ -1,0 +1,653 @@
+.intro {
+    position: relative;
+    height: 75vh;
+    overflow: hidden;
+    /* Imp to use because when we blurr img it becomes bigger than div */
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../Asset/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(8px);
+    z-index: 1;
+}
+
+.text {
+    position: relative;
+    top: 70px;
+    z-index: 3;
+    max-width: 900px;
+    padding: 20px;
+    color: var(--secondary-color);
+    line-height: 1.6;
+    text-align: center;
+}
+
+#head-text {
+    font-family: var(--head-font);
+    font-size: 40px;
+    text-transform: uppercase;
+    text-align: left;
+    position: relative;
+    left: 100px;
+}
+
+#edit-text {
+    font-size: 18px;
+    text-align: center;
+    position: relative;
+    left: 20px;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    height: 10vh;
+    gap: 30px;
+    padding-left: 40px;
+    position: relative;
+    bottom: 130px;
+    z-index: 4;
+}
+
+.border-effect {
+    border: 6px solid white;
+    box-shadow: 0px 10px 8px white;
+    transition: transform 0.4s ease;
+}
+
+.border-effect:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.intro1 {
+    position: relative;
+    height: 45vh;
+}
+
+.text1 {
+    position: relative;
+    color: var(--basic-color);
+    line-height: 1.6;
+    text-align: center;
+    padding-top: 75px;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+#edit-text1 {
+    line-height: 1.8;
+    font-size: 18px;
+    padding-top: 10px;
+    text-align: center;
+    color: var(--basic-color);
+
+}
+
+/* SERVICES SECTION*/
+.services {
+    background: var(--secondary-color);
+    padding: 70px 80px;
+}
+
+.services h2 {
+    color: var(--basic-color2);
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.services p.subtext {
+    text-align: center;
+    color: var(--basic-color2);
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+.service-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 2px solid #080808;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-icon img {
+    width: 60px;
+    height: 60px;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #0a0a0a;
+    line-height: 1.6;
+}
+
+/*WHY CHOOSE SECTION*/
+.why-section {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 40px;
+    padding: 60px 80px;
+    align-items: center;
+}
+
+.why-right h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+
+.why-right li {
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.why-right li strong {
+    font-weight: 800;
+    font-size: 18px;
+}
+
+
+/* Couple tour */
+.customise {
+    position: relative;
+    height: 90vh;
+    padding-top: 20px;
+    background-color: var(--ash-white);
+}
+
+.customise h1 {
+    color: var(--secondary-color);
+    text-align: center;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.customise p {
+    margin-left: 20%;
+    color: var(--secondary-color)
+}
+
+.tours {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px;
+    padding-left: 130px;
+    background: var(--ash-white);
+    padding-bottom: 40px;
+}
+
+.tour-card-pvt {
+    background: #ffffff;
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.tour-card-pvt img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tour-card-pvt p {
+    font-size: 14px;
+    color: #555;
+    margin: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tour-card-pvt h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 15px 20px;
+    line-height: 1.3;
+}
+
+#setup {
+    margin-left: 12px;
+}
+
+
+/* GROUP TOURS */
+
+.group-tours {
+    padding: 20px 80px;
+}
+
+.group-tours h2 {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-family: var(--head-font);
+    font-size: 50px;
+}
+
+.subtitle {
+
+    text-align: center;
+    color: #111010;
+    margin-bottom: 45px;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tour-card-grp {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 260px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card-grp img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    /* inset ka mtln hota hai k kisi element ko apne parent ke top, bottom, left aur right sab se laga do. like iek part bhi khali na rhy*/
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.duration {
+    color: #ffd200;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.overlay h3 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+#button {
+    position: relative;
+    bottom: -20px;
+    left: 550px;
+
+}
+
+.btn-div {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+/* Umrah */
+.umrah {
+    position: relative;
+    height: 75vh;
+    margin-top: 20px;
+    background-color: var(--ash-white);
+}
+
+.umrah-text {
+    position: relative;
+    top: 70px;
+    line-height: 1.8;
+    color: var(--secondary-color);
+    font-size: 45px;
+    text-align: left;
+    padding-left: 240px;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.umrah-text2 {
+    position: relative;
+    top: 70px;
+    line-height: 1.8;
+    color: var(--secondary-color);
+    font-size: 30px;
+    text-align: left;
+    padding-left: 80px;
+}
+
+.umrah-text3 {
+    position: relative;
+    top: 70px;
+    line-height: 1.8;
+    color: var(--secondary-color);
+    font-size: 20px;
+    text-align: left;
+    padding-left: 80px;
+}
+
+.umrah-img {
+    position: relative;
+    left: 900px;
+    bottom: 250px;
+}
+
+/* Meet my Team */
+
+.team-index {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    color: var(--basic-color1);
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.meet-home {
+    padding: 0 80px 70px;
+    position: relative;
+    margin-top: 30px;
+}
+
+.team-card {
+    background: #fff;
+    margin: 0 12px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.team-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 16px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 6px;
+}
+
+.card-content p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #110e0e;
+}
+
+.team-btn {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 18px;
+    width: fit-content;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+    left: 600px;
+    transition: transform 0.3s ease;
+}
+
+#team-set {
+    position: relative;
+    bottom: 24px;
+}
+
+.team-btn:hover {
+    background: var(--primary-color);
+    transform: translateY(-6px);
+    color: var(--basic-color2)
+}
+
+#u-set {
+    position: relative;
+    bottom: 70px;
+}
+
+/* Gallery */
+.lightGallery {
+    position: relative;
+    height: 150vh;
+    margin-top: 60px;
+    background-color: var(--secondary-color);
+    justify-self: center;
+}
+
+.lightGallery h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 40px;
+    color: var(--basic-color2);
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+
+}
+
+.images {
+    margin-top: 100px;
+    padding-top: 15px;
+}
+
+.image1 {
+    position: relative;
+    left: 50px;
+    bottom: 70px;
+}
+
+.image2 {
+    position: relative;
+    left: 70px;
+    bottom: 240px;
+}
+
+.image3 {
+    position: relative;
+    right: 160px;
+    top: 40px;
+}
+
+.image4 {
+    position: relative;
+    right: 270px;
+    bottom: 240px;
+}
+
+.image5 {
+    position: relative;
+    bottom: 568px;
+    left: 1080px;
+}
+
+.image6 {
+    position: relative;
+    left: 520px;
+    bottom: 230px;
+}
+
+.image7 {
+    position: relative;
+    right: 495px;
+    bottom: 230px;
+}
+
+.image8 {
+    position: relative;
+    right: 470px;
+    bottom: 225px;
+}
+
+.image9 {
+    position: relative;
+    bottom: 560px;
+    left: 1080px;
+}
+
+#gallery-set {
+    position: relative;
+    top: 30px;
+}
+
+#border-img {
+    border: 3px solid var(--primary-color);
+    border-radius: 20px;
+    box-shadow: 0px 3px 8px var(--basic-color2);
+}
+
+/* Testimonial */
+.testimonials {
+    margin-top: 70px;
+    padding: 50px 30px;
+    background: var(--ash-white);
+    text-align: center;
+    height: 90vh;
+}
+
+.testimonials h2 {
+    padding-bottom: 30px;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-transform: uppercase;
+    text-align: center;
+    color:var(--secondary-color)
+}
+
+.testimonial-container {
+    max-width: 700px;
+    margin: auto;
+    height: 600px;
+}
+
+.testimonial {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.slick-prev:before,
+.slick-next:before {
+    color: #0d6efd;
+}
+
+/* CTA */
+.cta-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+        url('img/cta-bg.jpg') center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.cta-section h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-family: var(--head-font);
+    font-size: 50px;
+    text-align: center;
+}
+
+.cta-text {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+.cta-subtext {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 14px 40px;
+    background: var(--secondary-color);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.test-img {
+    margin-left: 14%;
+}

@@ -1,0 +1,228 @@
+.intro {
+    position: relative;
+    height: 60vh;
+    overflow: hidden;
+    /* Imp to use because when we blurr img it becomes bigger than div */
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../Asset/arangkel2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(0px);
+    z-index: 1;
+}
+/* CONTACT US */
+
+        .wrapper {
+            border: 2px solid #000;
+            margin: 70px;
+            padding: 60px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .left {
+            flex: 1;
+        }
+
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        label span {
+            color: red;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #9aa8bf;
+            margin-bottom: 10px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        button {
+            background: #c4161c;
+            color: #fff;
+            padding: 10px 28px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .right img {
+            max-width: 100%;
+        }
+
+        /* validation errors */
+        label.error {
+            color: red;
+            font-size: 12px;
+            margin-top: -6px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        input.error,
+        textarea.error {
+            border-color: red;
+        }
+
+        .office-section {
+            background:
+                linear-gradient(rgba(196, 184, 184, 0.85), rgba(255, 255, 255, 0.85)),
+                url('../Asset/office-img.jpeg');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 20px;
+        }
+
+        .office-title {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+        }
+
+        /* CARDS CONTAINER */
+        .office-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* CARD */
+        .office-card {
+            background: rgba(0, 0, 0, 0.78);
+            color: #fff;
+            width: 420px;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+        }
+
+        .office-card h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .location {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .location i {
+            color: #fff;
+            margin-right: 6px;
+        }
+
+        .location span {
+            color: #ff2b2b;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .address {
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #ddd;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 230px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        /* LINKS */
+        .social-wrapper {
+ min-height:40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.social-item {
+    text-align: center;
+}
+
+.social-item a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+}
+
+.icon-circle img {
+    width: 32px;
+    height: 32px;
+}
+
+/* Facebook */
+.facebook {
+    border: 2px solid #000;
+}
+
+#F1{
+    border:none;
+}
+
+/* Instagram */
+.instagram {
+    border: 2px solid #000;
+}
+
+#I1{
+    border:none;
+}
+
+.social-item span {
+    text-decoration: none;
+}
+.team-btn {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 18px;
+    width: fit-content;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+transition: transform 0.25s ease;
+}
+
+.team-btn:hover {
+    background: var(--primary-color);
+    transform: translateY(-6px);
+    color: var(--basic-color2)}

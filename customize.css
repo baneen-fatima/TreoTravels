@@ -1,0 +1,158 @@
+.intro {
+    position: relative;
+    height: 70vh;
+    overflow: hidden;
+    /* Imp to use because when we blurr img it becomes bigger than div */
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../Asset/Untitled\ design.png");
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    filter: blur(0px);
+    z-index: 1;
+}
+
+
+
+/* SECTION */
+.section {
+  padding: 50px 60px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section p {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.card img {
+  width: 170px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.card-content {
+  text-align: left;
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card small {
+  color: #777;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.btn {
+  background: var(--secondary-color);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  display: inline-block;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+.btn:hover{
+background-color: var(--primary-color);}
+
+/* FORM */
+
+#formModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.formBox {
+    background: #fff;
+    width: 350px;
+    padding: 20px;
+    margin: 120px auto;
+    border-radius: 12px;
+}
+
+#close {
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.formBox h3 {
+    margin-bottom: 15px;
+}
+
+.formBox input,
+.formBox textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+label.error {
+    color: red;
+    font-size: 12px;
+    margin-top: -6px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+
+input.error,
+textarea.error {
+    border-color: red;
+}
+
+
+.submitBtn {
+    width: 100%;
+    padding: 10px;
+    background: #0b4d4a;
+    color:var(--basic-color2);
+    border: none;
+    cursor: pointer;
+}

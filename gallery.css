@@ -1,0 +1,67 @@
+.intro {
+    position: relative;
+    height: 125vh;
+    overflow: hidden;
+    /* Imp to use because when we blurr img it becomes bigger than div */
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../Asset/gallery1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(0px);
+    z-index: 1;
+}
+
+.head {
+    padding-top: 40px;
+    font-size: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    cursor: pointer;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.option {
+    padding: 0;
+    border-radius: 0;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.option.active {
+    padding: 15px 25px;
+    border-radius: 25px;
+    background-color: var(--primary-color);
+    color: var(--basic-color2);
+}
+
+.tour {
+    margin: 30px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border: 5px solid var(--secondary-color);
+}
+
+.tour img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid var(--secondary-color);
+    border-radius: 15px;
+    box-shadow: 0px 3px 8px var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.tour img:hover {
+    transform: scale(1.1)
+}

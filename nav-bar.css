@@ -1,0 +1,125 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+@font-face {
+    font-family: Grand Finale;
+    src: url(../Asset/GRAND\ FINALE.ttf);
+}
+@font-face {
+    font-family: Cambria;
+    src: url(../Asset/cambria.ttf);
+}
+
+@font-face {
+    font-family: coneria;
+    src: url(../Asset/Demo_ConeriaScript.ttf);
+}
+
+:root {
+    --primary-color: #1da099;
+    --primary-font: cambria;
+    --head-font: Grand Finale;
+    --secondary-color: #0d4744;
+    --secondary-font: coneria;
+    --basic-color: black;
+    --basic-color2: white;
+    --ash-white: #e7efe6;
+    --primary-red: red;
+    --text-dark: #333333;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: var(--primary-font);
+}
+
+.main {
+    width: 118vw;
+    height: 12vh;
+    background: radial-gradient(circle, rgba(29, 160, 153, 1) 9%, rgba(13, 71, 68, 1) 67%);
+}
+
+#custom-icon {
+    color: var(--basic-color2);
+}
+
+p {
+    color: var(--basic-color2);
+}
+
+.icons {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    left: 1175px;
+    top: -6px;
+    gap: 10px;
+}
+
+#icons {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    left: 40px;
+    top: 13px;
+    gap: 13px;
+}
+
+.nav-bar {
+    display: inline-block;
+    height: 12vh;
+    width: 86vw;
+    border: 2px solid var(--basic-color2);
+    border-radius: 13px;
+    position: relative;
+    top: 16px;
+    left: 90px;
+    background-color: var(--basic-color2);
+    box-shadow: 0 14px 12px rgb(247, 244, 244);
+    z-index: 2;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    font-family: var(--primary-font);
+    font-size: 18px;
+    gap: 20px;
+    position: relative;
+    top: 23px;
+    left: 40px
+}
+
+#menu li {
+    list-style: none;
+}
+
+#menu li a {
+    color: var(--basic-color1);
+    text-decoration: none;
+}
+
+#menu li:hover {
+    color: var(--secondary-color);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.image {
+    position: relative;
+    bottom: 120px;
+    left: 520px;
+}
+
+.nav-menu2 {
+    display: flex;
+    flex-direction: row;
+    font-family: var(--primary-font);
+    font-size: 18px;
+    gap: 20px;
+    position: relative;
+    bottom: 200px;
+    left: 730px;
+}
